@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="72" fill="#0B0B0B"/>
+  <!-- monitor body -->
+  <rect x="48" y="72" width="360" height="260" rx="24" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="18"/>
+  <!-- title bar -->
+  <rect x="66" y="90" width="324" height="44" rx="10" fill="#29ABE2"/>
+  <circle cx="94" cy="112" r="8" fill="#0B0B0B"/>
+  <circle cx="122" cy="112" r="8" fill="#0B0B0B"/>
+  <circle cx="150" cy="112" r="8" fill="#0B0B0B"/>
+  <rect x="180" y="104" width="170" height="16" rx="8" fill="#0B0B0B"/>
+  <!-- code brackets -->
+  <path d="M168 200 L120 240 L168 280" stroke="#0B0B0B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M240 200 L288 240 L240 280" stroke="#0B0B0B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M220 188 L188 292" stroke="#0B0B0B" stroke-width="20" stroke-linecap="round"/>
+  <!-- gear -->
+  <g transform="translate(360 250)">
+    <path d="M-8-52 h16 l4 14 a48 48 0 0 1 14 6 l12-8 12 12 -8 12 a48 48 0 0 1 6 14 l14 4 v16 l-14 4 a48 48 0 0 1 -6 14 l8 12 -12 12 -12-8 a48 48 0 0 1 -14 6 l-4 14 h-16 l-4-14 a48 48 0 0 1 -14-6 l-12 8 -12-12 8-12 a48 48 0 0 1 -6-14 l-14-4 v-16 l14-4 a48 48 0 0 1 6-14 l-8-12 12-12 12 8 a48 48 0 0 1 14-6 z" fill="#29ABE2" stroke="#0B0B0B" stroke-width="10" stroke-linejoin="round"/>
+    <circle cx="0" cy="4" r="16" fill="#FFFFFF" stroke="#0B0B0B" stroke-width="10"/>
+  </g>
+  <!-- stand -->
+  <rect x="176" y="332" width="104" height="36" rx="8" fill="#29ABE2" stroke="#0B0B0B" stroke-width="14"/>
+  <rect x="132" y="392" width="192" height="32" rx="16" fill="#29ABE2" stroke="#0B0B0B" stroke-width="14"/>
+  <rect x="168" y="360" width="48" height="36" fill="#29ABE2" stroke="#0B0B0B" stroke-width="12"/>
+</svg>
