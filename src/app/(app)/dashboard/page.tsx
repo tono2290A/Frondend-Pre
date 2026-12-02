@@ -11,8 +11,8 @@ import {
   IconPackage,
   IconSwap,
 } from "@/components/Icons";
-import { api } from "@/lib/api";
-import { formatDate, formatMoney, greeting } from "@/lib/format";
+import { api } from "@/api/client";
+import { formatDate, formatMoney, greeting } from "@/utils/format";
 import { getUser } from "@/lib/session";
 import type { DashboardSummary } from "@/lib/types";
 

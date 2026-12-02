@@ -5,9 +5,9 @@ import { usePathname, useRouter } from "next/navigation";
 import { useCallback, useEffect, useState, useSyncExternalStore, type ReactNode } from "react";
 import { IconBell, IconMenu } from "@/components/Icons";
 import { Sidebar } from "@/components/Sidebar";
-import { api } from "@/lib/api";
+import { api } from "@/api/client";
 import { getUser, isLoggedIn } from "@/lib/session";
-import { initials } from "@/lib/format";
+import { initials } from "@/utils/format";
 import type { SessionUser } from "@/lib/types";
 
 const TITLES: Record<string, { title: string; subtitle: string }> = {

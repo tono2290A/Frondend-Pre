@@ -5,7 +5,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { Suspense, useState, type FormEvent } from "react";
 import { AuthShell, Field, inputCls } from "@/components/AuthShell";
 import { useToast } from "@/components/Toast";
-import { api, ApiError } from "@/lib/api";
+import { api, ApiError } from "@/api/client";
 
 function RecoveryCodeForm() {
   const router = useRouter();

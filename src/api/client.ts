@@ -1,4 +1,4 @@
-import { clearSession, getToken } from "./session";
+import { clearSession, getToken } from "../lib/session";
 
 export class ApiError extends Error {
   constructor(

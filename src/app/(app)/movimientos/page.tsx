@@ -3,8 +3,8 @@
 import { useCallback, useEffect, useState, type FormEvent } from "react";
 import { IconArrowDown, IconArrowUp, IconCheck } from "@/components/Icons";
 import { useToast } from "@/components/Toast";
-import { api, ApiError } from "@/lib/api";
-import { formatDate, todayISO } from "@/lib/format";
+import { api, ApiError } from "@/api/client";
+import { formatDate, todayISO } from "@/utils/format";
 import type { Movement, MovementInput, MovementType, Product } from "@/lib/types";
 
 export default function MovementsPage() {

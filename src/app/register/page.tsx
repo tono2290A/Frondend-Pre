@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 import { AuthShell, Field, inputCls } from "@/components/AuthShell";
 import { useToast } from "@/components/Toast";
-import { api, ApiError } from "@/lib/api";
+import { api, ApiError } from "@/api/client";
 
 export default function RegisterPage() {
   const router = useRouter();

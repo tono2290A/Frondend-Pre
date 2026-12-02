@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useState } from "react";
 import { IconAlertTriangle, IconChevronRight, IconPackage, IconPlus } from "@/components/Icons";
 import { useToast } from "@/components/Toast";
-import { api, ApiError } from "@/lib/api";
+import { api, ApiError } from "@/api/client";
 import type { AlertsPayload, ProductStatus } from "@/lib/types";
 
 const STATUS_STYLES: Record<ProductStatus, { label: string; cls: string; dot: string }> = {

@@ -4,8 +4,8 @@ import { useCallback, useEffect, useState, type FormEvent } from "react";
 import { IconEye, IconPackage, IconPencil, IconPlus, IconSearch, IconTrash } from "@/components/Icons";
 import { Modal } from "@/components/Modal";
 import { useToast } from "@/components/Toast";
-import { api, ApiError } from "@/lib/api";
-import { formatMoney } from "@/lib/format";
+import { api, ApiError } from "@/api/client";
+import { formatMoney } from "@/utils/format";
 import type { Product, ProductInput, ProductStatus } from "@/lib/types";
 
 const STATUS_STYLES: Record<ProductStatus, { label: string; cls: string; dot: string }> = {
